@@ -1,0 +1,13 @@
+[project]
+name = "landppt-launcher-shell"
+version = "0.1.0"
+description = "Standalone PyInstaller launcher shell for LandPPT (decoupled from LandPPT wheel updates)"
+requires-python = ">=3.11"
+dependencies = [
+    "pywebview>=6.2.1",
+]
+
+[dependency-groups]
+build = [
+    "pyinstaller>=6.10.0",
+]

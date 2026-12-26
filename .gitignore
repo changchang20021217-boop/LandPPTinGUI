@@ -1,0 +1,18 @@
+# Built desktop executable & PyInstaller artifacts
+/LandPPT.exe
+/shell/build/
+/shell/.venv/
+
+# Runtime state & logs
+/data/
+/logs/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
